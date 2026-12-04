@@ -4,7 +4,7 @@ CFLAGS = -Wall -Wextra -std=c17 -g
 FUENTES = main.c disco/disco.c entrada/entrada.c archivos/archivo.c asignacion/asignacion.c simulacion/simulacion.c
 
 simulador: $(FUENTES)
-	$(CC) $(CFLAGS) -o simulador $(FUENTES)
+	$(CC) $(CFLAGS) -o simulador $(FUENTES) -lpthread
 
 prueba_disco: pruebas/prueba_disco.c disco/disco.c
 	$(CC) $(CFLAGS) -o prueba_disco pruebas/prueba_disco.c disco/disco.c
